@@ -1,8 +1,10 @@
-# Design System Skill Project
+# Design System Power Builder
 
 ## About this project
 
-This is a design system skill project that documents your design system and builds it into a Kiro Power. The design team manages standards centrally — styles, patterns, accessibility, and composition rules — while engineering teams choose their own technology stack. The skill serves as the rules and guidance layer, usable for prototyping, development, or as a stand-in for the design-oriented aspects of a design system. Core goals: consistency, centralized solutions to common problems, and more efficient execution against user needs.
+This is a design system power builder that allows you to document the design portion your design system as a Kiro Power. This allows the design-related portion of the design system to be leveraged and operate separatley from the technology underneath it. This allows rules to be authored and enforced in the IDE and allows it to exist separately from your UI framework. The default project that it generates is based on ShadCN, but the power's component files can be switched over to reference any public UI framework (or multiple if needed). 
+
+This allow design teams to manage standards centrally — styles, patterns, accessibility, and composition rules — while engineering teams choose their own technology stack. The power serves as the rules and guidance layer, usable for prototyping, development, or as a stand-in for the design-oriented aspects of a design system. Core goals: consistency, centralized solutions to common problems, and more efficient execution against user needs.
 
 ## Getting started
 

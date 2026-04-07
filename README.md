@@ -2,9 +2,7 @@
 
 ## About this project
 
-This is a design system power builder that allows you to document the design portion your design system as a Kiro Power. This allows the design-related portion of the design system to be leveraged and operate separatley from the technology underneath it. This allows rules to be authored and enforced in the IDE and allows it to exist separately from your UI framework. The default project that it generates is based on ShadCN, but the power's component files can be switched over to reference any public UI framework (or multiple if needed). 
-
-This allow design teams to manage standards centrally — styles, patterns, accessibility, and composition rules — while engineering teams choose their own technology stack. The power serves as the rules and guidance layer, usable for prototyping, development, or as a stand-in for the design-oriented aspects of a design system. Core goals: consistency, centralized solutions to common problems, and more efficient execution against user needs.
+This is a design system power builder that documents the design portion of your design system as a Kiro Power. It allows the design-related aspects of a design system to operate separately from the technology underneath it. Rules are authored and enforced in the IDE, independent of your UI framework. The default project it generates is based on shadCN, but the component files can reference any public UI framework (or multiple if needed). Design teams manage standards centrally — styles, patterns, accessibility, and composition rules — while engineering teams choose their own technology stack. The power serves as the rules and guidance layer, usable for prototyping, development, or as a stand-in for the design-oriented aspects of a design system. Core goals: consistency, centralized solutions to common problems, and more efficient execution against user needs.
 
 ## Getting started
 
@@ -88,7 +86,7 @@ Check all project files against optimization rules — TL;DR sections, code fenc
 | [shadCN](https://ui.shadcn.com) | Component library. All component specs are based on shadCN's API, variants, and composition patterns |
 | [Tailwind CSS](https://tailwindcss.com) | Utility-first CSS framework. Theme variables map to Tailwind utilities |
 | [Radix UI](https://radix-ui.com) | Headless primitives underneath shadCN components. Referenced for accessibility patterns |
-| [Storybook](https://storybook.js.org) | Component development environment. The skill can generate a full Storybook from component specs |
+| [Storybook](https://storybook.js.org) | Component development environment. The power can generate a full Storybook from component specs |
 | [Motion](https://motion.dev) | Animation library. Used when CSS transitions aren't sufficient |
 | [Lucide](https://lucide.dev) | Icon library (shadCN default). Icon semantics are consistent across themes |
 
@@ -124,7 +122,7 @@ The default content uses shadCN and Tailwind. To use a different component libra
 │   │   └── /copywriting      — Voice and tone, glossary
 │   ├── /tech                 — Technical guidelines, shadCN, Storybook, Motion, Lucide
 │   ├── /setup                — MCP server setup
-│   └── /workflows            — Skill workflows
+│   └── /workflows            — Power workflows
 └── /dist/kiro                — Kiro Power build output
 ```
 

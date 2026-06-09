@@ -34,10 +34,10 @@ Create the following directory structure in the current workspace:
 ├── todos.md
 ├── .editorconfig
 ├── .kiro/hooks/
-│   ├── pre-commit-audit.kiro.hook
-│   ├── build-power.kiro.hook
-│   ├── manual-sync.kiro.hook
-│   └── optimization-audit.kiro.hook
+│   ├── pre-commit-audit.json
+│   ├── build-power.json
+│   ├── manual-sync.json
+│   └── optimization-audit.json
 ├── /src
 │   ├── /design-system
 │   │   ├── design-system.md

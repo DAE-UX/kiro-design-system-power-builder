@@ -35,9 +35,13 @@ Create the following directory structure in the current workspace:
 ├── .editorconfig
 ├── .kiro/hooks/
 │   ├── pre-commit-audit.json
+│   ├── pre-commit-audit.kiro.hook
 │   ├── build-power.json
+│   ├── build-power.kiro.hook
 │   ├── manual-sync.json
-│   └── optimization-audit.json
+│   ├── manual-sync.kiro.hook
+│   ├── optimization-audit.json
+│   └── optimization-audit.kiro.hook
 ├── /src
 │   ├── /design-system
 │   │   ├── design-system.md
@@ -67,7 +71,7 @@ Copy all files from `src-content/` to the project's `/src` directory, maintainin
 
 ### 5. Copy hook templates
 
-Copy all files from `hook-templates/` to the project's `.kiro/hooks/` directory.
+Copy all files from `hook-templates/` to the project's `.kiro/hooks/` directory. Both `.json` (v2) and `.kiro.hook` (v1) formats are provided for each hook. This ensures compatibility whether the consumer is on Kiro `0.12.315-insider`+ (which reads `.json`) or `0.12.138-stable` or earlier (which reads `.kiro.hook`). The `.kiro.hook` files can be removed once all contributors are on `0.12.315-insider` or later.
 
 ### 6. Generate default theme
 
